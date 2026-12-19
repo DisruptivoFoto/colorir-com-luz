@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Colorir com Luz</title>
+<meta name="description" content="Histórias de Luz — app de colorir e desenhar para crianças">
+<meta name="theme-color" content="#7cc4f4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Colorir com Luz">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- GALERIA -->
+<section id="home" class="screen active">
+  <header class="hero">
+    <h1><span class="b">Colorir</span> <span class="d">com</span> <span class="o">Luz</span></h1>
+    <p>Escolha um desenho e pinte com amor ✨</p>
+  </header>
+  <nav id="chips" class="chips"></nav>
+  <main id="grid" class="grid"></main>
+  <button id="offlineBtn" class="install off">⬇ Baixar tudo para usar sem internet</button>
+  <button id="installBtn" class="install" hidden>📲 Instalar no meu aparelho</button>
+  <footer class="foot">Histórias de Luz · Educação Cristã Divertida</footer>
+</section>
+
+<!-- ESTÚDIO -->
+<section id="studio" class="screen">
+  <div class="topbar">
+    <button id="backBtn" class="ibtn" aria-label="Voltar">⬅</button>
+    <div id="pageName" class="ptitle"></div>
+    <button id="undoBtn" class="ibtn" aria-label="Desfazer">↩</button>
+    <button id="saveBtn" class="ibtn accent" aria-label="Salvar">💾</button>
+  </div>
+
+  <div id="stage" class="stage">
+    <div id="board" class="board">
+      <canvas id="paint"></canvas>
+      <canvas id="lines"></canvas>
+    </div>
+  </div>
+
+  <div class="dock">
+    <div class="tools">
+      <button class="tool active" data-tool="fill"><i>🪣</i><span>Balde</span></button>
+      <button class="tool" data-tool="brush"><i>🖍️</i><span>Lápis</span></button>
+      <button class="tool" data-tool="eraser"><i>🧽</i><span>Borracha</span></button>
+      <div class="sizes" id="sizes">
+        <button data-size="8" aria-label="Fino"><b style="--s:6px"></b></button>
+        <button data-size="22" class="active" aria-label="Médio"><b style="--s:12px"></b></button>
+        <button data-size="48" aria-label="Grosso"><b style="--s:20px"></b></button>
+      </div>
+      <button id="clearBtn" class="tool small"><i>🗑️</i><span>Limpar</span></button>
+    </div>
+    <div class="palette" id="palette"></div>
+  </div>
+</section>
+
+<div id="toast" class="toast"></div>
+<script src="pages.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

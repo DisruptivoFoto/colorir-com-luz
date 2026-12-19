@@ -1,0 +1,17 @@
+{
+  "name": "Colorir com Luz — Histórias de Luz",
+  "short_name": "Colorir com Luz",
+  "description": "Pinte e desenhe histórias bíblicas no tablet ou celular.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#d9efff",
+  "theme_color": "#7cc4f4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
