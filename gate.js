@@ -2,7 +2,7 @@
 // Para trocar: node set-senha.mjs "nova senha"  (e depois publicar de novo)
 (() => {
   const SALT = 'colorir-luz-v1', ITER = 100000;
-  const HASH = 'a93e14cfce73ce7f5f8d0405fdc17096a560f3d79af198a75ba33063670e23a8';
+  const HASH = 'ae0f410fc9115987dacb811f7019ee742e5604f53703ad4fc8ca33355015a1a2';
   const gate = document.getElementById('gate');
   try { if (localStorage.getItem('unlock') === HASH) { gate.hidden = true; return; } } catch {}
   async function hash(p) {
